@@ -1,8 +1,12 @@
 import math
 
+# Получить площадь прямоугольного треугольника
+
 
 def get_area(a, b):
     return a * b
+
+# Рассчитать гипотенузу
 
 
 def get_hypotenuse(a, b):
